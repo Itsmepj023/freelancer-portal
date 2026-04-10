@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}Logout - Freelancer Portal{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card text-center">
+            <div class="card-body">
+                <i class="fas fa-sign-out-alt fa-3x text-primary mb-3"></i>
+                <h3>You have been logged out</h3>
+                <p class="text-muted">Thank you for using Freelancer Portal</p>
+                <a href="{% url 'accounts:login' %}" class="btn btn-primary">
+                    <i class="fas fa-sign-in-alt me-2"></i>Login Again
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
